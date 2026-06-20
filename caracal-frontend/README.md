@@ -9,8 +9,19 @@ Currently, two official plugins are available:
 
 ## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# Frontend
 
-## Expanding the ESLint configuration
+This directory contains the React + Vite frontend for this project.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+For usage, setup, and run instructions see the repository README at:
+
+[Repository README](../README.md)
+
+Common commands
+
+```bash
+cd caracal-frontend
+npm install
+npm run dev    # start dev server
+npm run build  # build for production
+```
